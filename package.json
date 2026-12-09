@@ -34,13 +34,13 @@
 		"astro": "astro"
 	},
 	"dependencies": {
-		"@astrojs/markdown-satteri": "^0.4.2",
-		"@astrojs/starlight": "^0.42.4",
+		"@astrojs/markdown-satteri": "^0.4.10",
+		"@astrojs/starlight": "^0.43.2",
 		"@astrojs/starlight-tailwind": "^5.0.0",
-		"@fontsource-variable/noto-sans-thai": "^5.3.0",
-		"@tailwindcss/vite": "^4.3.3",
-		"astro": "^7.3.5",
-		"sharp": "^0.35.5",
+		"@fontsource-variable/noto-sans-thai": "^5.3.1",
+		"@tailwindcss/vite": "^4.3.5",
+		"astro": "^7.4.14",
+		"sharp": "^0.35.6",
 		"tailwindcss": "^4.3.3"
 	},
 	"devDependencies": {
